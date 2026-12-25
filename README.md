@@ -5,6 +5,8 @@ Our system for IndoML Datathon 2026, Track 1 (noise event detection).
 
 Team Hydra: Manish Joshi, Neeraj Singh Aithani.
 
+**Winner — IndoML Datathon 2026, Track 1.** 1st on the final Phase 2 leaderboard, Combined 1.6168. Presented at IIT Kharagpur, December 2026.
+
 Class-agnostic sound event detection on Indic speech from the Vaani corpus: for every clip, predict the onset and offset of each non-speech noise event.
 This repository holds the complete training and inference code for our two systems, their configurations, and scripts to fetch the trained checkpoints.
 
@@ -12,7 +14,7 @@ This repository holds the complete training and inference code for our two syste
 |---|---|---|
 | **Router-free** (`generic_224`) | One pipeline for every clip: five students trained on blended natural/synthetic data, two decodes each, one weighted vote | 1.6114 |
 | Router-free + long-span rule (`generic`) | The same, with clusters of at least 6 s kept at a lower weight | submitted as 285, no board score available |
-| **Routed** (`separate`, leaderboard entry) | A peak-level test sends the organisers' synthetic mixtures to four specialists and natural recordings to a six-model vote | **1.6168** (F1 0.7903, Dice 0.8265), 2nd |
+| **Routed** (`separate`, leaderboard entry) | A peak-level test sends the organisers' synthetic mixtures to four specialists and natural recordings to a six-model vote | **1.6168** (F1 0.7903, Dice 0.8265), **1st** |
 
 The technical report is `docs/technical_report.pdf`.
 
